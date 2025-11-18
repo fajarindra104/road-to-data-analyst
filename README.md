@@ -8,7 +8,7 @@ Repository ini dibuat dengan tujuan untuk belajar, memahami, dan mendalami SQL s
 ## Repository
 - Latihan dasar: SELECT, WHERE, ORDER BY
 - JOIN antar tabel
-- Studi kasus mini (warung digital, pustakawan, pendidikan)
+- Studi kasus mini
 - Insight sederhana dari dataset publik
 
 ## 📅 Progress Belajar
@@ -20,4 +20,4 @@ Belajar dilakukan secara fleksibel, disesuaikan dengan rutinitas kuliah dan kerj
 
 ---
 
-> “Belajar SQL itu kayak nyusun menu warung—harus tahu bahan, cara masak, dan siapa yang mau makan.” – Akang & Bre
+> “Mendalami hal yang menjadi minat lebih berharga, daripada terlena dengan hal yang tidak disukai"
